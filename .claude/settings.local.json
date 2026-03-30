@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/Claude_Code/**)",
+      "Bash(cp -r todoapp/. countdown_app/ --exclude=node_modules --exclude=.next)",
+      "Bash(rsync -a --exclude=node_modules --exclude=.next todoapp/ countdown_app/)"
+    ]
+  }
+}
