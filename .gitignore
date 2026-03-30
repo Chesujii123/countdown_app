@@ -5,6 +5,9 @@ node_modules/
 .next/
 out/
 
+# capacitor
+ios/App/Pods/
+
 # misc
 .DS_Store
 *.pem
